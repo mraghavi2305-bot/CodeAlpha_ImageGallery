@@ -22,7 +22,7 @@ find a specific image with search and category filters.
 
 ## Live demo
 
-[View the live demo](https://your-live-demo-url.example) *(replace this placeholder with your deployed URL).*
+[View the live demo](https://mraghavi2305-bot.github.io/CodeAlpha_ImageGallery/) 
 
 ## Screenshots
 
